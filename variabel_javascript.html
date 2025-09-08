@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Javascript</title>
+</head>
+<body>
+    <h4 id="Hasil_Penjumlahan"></h4>
+    <h4 id="Hasil_Pengurangan"></h4>
+    <h4 id="Hasil_Perkalian"></h4>
+    <h4 id="Hasil_Pembagian"></h4>
+
+    <script>
+        // variabel string/text
+        var nama = "vella";
+
+        // variabel number/angka
+        var umur = "21"
+
+        // variabel boolean/true-false
+        var jomblo = !true;
+
+        // variabel array/daftar
+        var buah = ["mangga", "pisang", "apel"];
+        var urutan_angka = [1, 2, 3, 4, 5];
+        console.log(
+            "Nama: " + nama + 
+            ", Umur:" + umur + 
+            ", Jomblo:" + jomblo +
+            ", Buah:" + buah[1]
+        );
+
+        // aritmatika + - * /
+        var a = 100;
+        var b = 123;
+
+        // penjumlahan
+        var jumlah = a + b;
+        var hasil_jumlah = 
+            "Jumlah dari " + a + " dan " + b + " adalah " + jumlah;
+        console.log(hasil_jumlah);
+        // menampilkan hasil penjumlahan ke halaman web pada element dengan id Hasil_Penjumlahan
+        document.getElementById("Hasil_Penjumlahan").innerHTML = hasil_jumlah;
+
+        // pengurangan
+        var kurang = a - b;
+        var hasil_kurang = "Pengurangan dari " + a + " dan " + b + " adalah " + kurang
+        console.log(hasil_kurang);
+        // menampilkan hasil pengurangan ke halaman web pada element dengan id Hasil_Pengurangan
+        document.getElementById("Hasil_Pengurangan").innerHTML = hasil_kurang;
+
+        // perkalian
+        var kali = a * b;
+        var hasil_kali = "Perkalian dari " + a + " dan " + b + " adalah " + kali
+        console.log(hasil_kali);
+        // menampilkan hasil perkalian ke halaman web pada element dengan id Hasil_Perkalian
+        document.getElementById("Hasil_Perkalian").innerHTML = hasil_kali;
+
+        // pembagian
+        var bagi = a / b;
+        var hasil_bagi = "Pembagian dari " + a + " dan " + b + " adalah " + bagi
+        console.log(hasil_bagi);
+        // menampilkan hasil pembagian ke halaman web pada element dengan id Hasil_Pembagian
+        document.getElementById("Hasil_Pembagian").innerHTML = hasil_bagi;
+    </script>
+</body>
+</html>
